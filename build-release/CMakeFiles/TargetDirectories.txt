@@ -1,0 +1,9 @@
+/home/user/Desktop/counter/build-release/CMakeFiles/counter.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/edit_cache.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/rebuild_cache.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/list_install_components.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/install.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/install/local.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/install/strip.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/counter_autogen_timestamp_deps.dir
+/home/user/Desktop/counter/build-release/CMakeFiles/counter_autogen.dir

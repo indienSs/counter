@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/user/Desktop/counter/build-release/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
